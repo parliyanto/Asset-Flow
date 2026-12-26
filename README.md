@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="docs/images/banner.png" width="100%" alt="AssetFlow: aset kantor tercatat, dari serah terima sampai kembali">
+<a href="https://assetflow-parli.vercel.app"><img src="docs/images/banner.png" width="100%" alt="AssetFlow: aset kantor tercatat, dari serah terima sampai kembali"></a>
 
 <br>
 
 Aplikasi web untuk mencatat aset kantor: siapa yang memegang, bagaimana kondisinya, dan kapan harus kembali.
+
+<a href="https://assetflow-parli.vercel.app"><img src="docs/images/tombol-demo.png" height="54" alt="Buka demo AssetFlow"></a>
+
+[assetflow-parli.vercel.app](https://assetflow-parli.vercel.app)
 
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-111827?logo=nextdotjs&logoColor=white) ![React 19](https://img.shields.io/badge/React-19-3467f6?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3ecf8e?logo=supabase&logoColor=white)
 
@@ -57,7 +61,17 @@ Aplikasi web untuk mencatat aset kantor: siapa yang memegang, bagaimana kondisin
 
 ## Coba mode demo
 
-Mode demo memakai data perusahaan fiktif. Tidak perlu database, dan perubahan tidak disimpan. Siapkan [Node.js](https://nodejs.org) 20.9 atau lebih baru.
+Buka **[assetflow-parli.vercel.app](https://assetflow-parli.vercel.app)**, lalu tekan **Sign in**. Akun demonya sudah terisi:
+
+| Email | Password |
+| --- | --- |
+| `admin@assetflow.local` | `Demo123!` |
+
+Isinya data perusahaan fiktif, dan perubahan tidak disimpan.
+
+### Menjalankannya di komputer sendiri
+
+Tidak perlu database, cukup [Node.js](https://nodejs.org) 20.9 atau lebih baru.
 
 ```bash
 git clone https://github.com/parliyanto/asset.git
@@ -72,11 +86,7 @@ ASSETFLOW_DEMO_MODE=true
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 ```
 
-Jalankan `npm run dev`, buka `http://localhost:3000`, lalu masuk dengan akun demo:
-
-| Email | Password |
-| --- | --- |
-| `admin@assetflow.local` | `Demo123!` |
+Jalankan `npm run dev`, lalu buka `http://localhost:3000`.
 
 ## Pasang dengan Supabase
 
